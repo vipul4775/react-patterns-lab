@@ -1,0 +1,71 @@
+{
+  "name": "react-patterns-lab",
+  "version": "1.0.0",
+  "description": "Production-grade React patterns, performance optimization, and browser API implementations",
+  "private": true,
+  "scripts": {
+    "dev:infinite-scroll": "npm run dev --workspace=infinite-scroll",
+    "dev:debounced-search": "npm run dev --workspace=debounced-search",
+    "dev:advanced-todo": "npm run dev --workspace=advanced-todo",
+    "dev:modal-system": "npm run dev --workspace=modal-system",
+    "dev:custom-usefetch": "npm run dev --workspace=custom-usefetch",
+    "dev:form-validation": "npm run dev --workspace=form-validation",
+    "dev:virtualized-list": "npm run dev --workspace=virtualized-list",
+    "dev:auth-flow": "npm run dev --workspace=auth-flow",
+    "dev:drag-drop-board": "npm run dev --workspace=drag-drop-board",
+    "dev:theme-switcher": "npm run dev --workspace=theme-switcher",
+    "build:all": "npm run build --workspaces",
+    "build:infinite-scroll": "npm run build --workspace=infinite-scroll",
+    "build:debounced-search": "npm run build --workspace=debounced-search",
+    "build:advanced-todo": "npm run build --workspace=advanced-todo",
+    "build:modal-system": "npm run build --workspace=modal-system",
+    "build:custom-usefetch": "npm run build --workspace=custom-usefetch",
+    "build:form-validation": "npm run build --workspace=form-validation",
+    "build:virtualized-list": "npm run build --workspace=virtualized-list",
+    "build:auth-flow": "npm run build --workspace=auth-flow",
+    "build:drag-drop-board": "npm run build --workspace=drag-drop-board",
+    "build:theme-switcher": "npm run build --workspace=theme-switcher",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview:all": "npm run preview --workspaces",
+    "clean": "rm -rf apps/*/dist apps/*/node_modules node_modules",
+    "clean:dist": "rm -rf apps/*/dist",
+    "reinstall": "npm run clean && npm install"
+  },
+  "workspaces": [
+    "apps/infinite-scroll",
+    "apps/debounced-search",
+    "apps/advanced-todo",
+    "apps/modal-system",
+    "apps/custom-usefetch",
+    "apps/form-validation",
+    "apps/virtualized-list",
+    "apps/auth-flow",
+    "apps/drag-drop-board",
+    "apps/theme-switcher"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.7",
+    "@mui/material": "^7.3.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^6.28.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
